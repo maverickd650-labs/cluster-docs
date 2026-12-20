@@ -4,7 +4,7 @@ gitdb==4.0.12
 GitPython==3.2.1
 Markdown==3.11.4
 Pygments==2.21.0
-pymdown-extensions==14.0
+pymdown-extensions==14.0.1
 PyYAML==6.0.5
 setuptools==84.2.1
 smmap==5.0.3
